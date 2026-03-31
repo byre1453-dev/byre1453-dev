@@ -1,16 +1,14 @@
-## Hi there 👋
+Markdown
+# Hi, I'm Bilge Kaan Uslu! 🎭
 
-<!--
-**byre1453-dev/byre1453-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```bash
+$ identity
+> To understand how a system works is to know how to surpass it.
+> A journey built on hacker vision and ideology. 🛡️
+🛠️ Operational Tools: Practicing with Nmap, Metasploit, Aircrack-ng and the Kali Linux ecosystem.
 
-Here are some ideas to get you started:
+📚 The Journey: Developing cybersecurity fundamentals and an offensive mindset under the guidance of Bilişim Akademisi and Atıl Samancıoğlu.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👁️ Vision: Not just using technical tools, but grasping the logic of the system, finding the weakest link, and representing this ideology within ethical boundaries.
+
+"Control is an illusion."
